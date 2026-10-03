@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+data/local/
+workflows/runs/
+outputs/
+.aios/private/
+*.log
+transcripts/
+exports/

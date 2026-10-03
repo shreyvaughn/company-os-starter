@@ -1,0 +1,19 @@
+# Examples only; none is connected.
+sources:
+  - name: "Example CRM"
+    type: crm
+    status: planned
+    permission: read_only
+    location: "owner to supply"
+    as_of: null
+    last_successful_read: null
+    freshness_expectation: "owner to define"
+  - name: "Example meeting notes"
+    type: meetings
+    status: planned
+    permission: read_only
+    location: "owner to supply"
+    as_of: null
+    last_successful_read: null
+    freshness_expectation: "owner to define"
+# Add revenue, ads, sales, or marketing sources only when relevant.

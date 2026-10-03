@@ -1,0 +1,10 @@
+actions:
+  read_selected_local: {default: allowed, evidence: source_path}
+  draft_local: {default: allowed, evidence: draft_path}
+  change_context: {default: owner_review, evidence: source_and_review}
+  write_external: {default: explicit_approval, evidence: target_and_receipt}
+  send_or_publish: {default: explicit_approval, evidence: content_target_and_receipt}
+  spend: {default: explicit_approval, evidence: amount_cap_and_receipt}
+  deploy: {default: explicit_approval, evidence: environment_and_receipt}
+  production_data_change: {default: explicit_approval, evidence: exact_change_and_receipt}
+  destructive_change: {default: explicit_approval, evidence: exact_target_and_recovery}

@@ -1,0 +1,20 @@
+# Onboarding progress. Save accepted answer batches; unknown is valid.
+status: not_started
+completed_batches: []
+company: null
+offer: null
+audience: null
+north_star: null
+near_term_goal: null
+first_task: null
+existing_documents: []
+stack: []
+permissions:
+  read: selected_local_only
+  draft: local_allowed
+  write: ask
+  send: ask
+  spend: ask
+  deploy: ask
+selected_department: null
+first_result: null
