@@ -5,7 +5,7 @@
 data/local/
 workflows/runs/
 outputs/
-.aios/private/
+.company-os/private/
 *.log
 transcripts/
 exports/
