@@ -1,4 +1,4 @@
-# My AIOS capability
+# My Company OS capability
 
 A checked box requires evidence in this clone. The onboarding skill fills this from observed work; do not mark a planned or configured connection verified.
 
@@ -28,4 +28,25 @@ A checked box requires evidence in this clone. The onboarding skill fills this f
 **Why:** Pending first result.
 **Dependency:** Pending.
 **Proof of done:** Pending.
-**Next command:** “Increase my AIOS capability.”
+**Next command:** “Increase my Company OS capability.”
+
+## Agents
+
+Each agent has a card in `agents/`. Status stays Planned until a skill or live build is verified in this clone. Four agents run now as skills: Ghostwriter, Call Analyst, Proposal Builder, and Inbox Manager.
+
+- [ ] Lead Hunter (Planned, card only)
+- [ ] Outreach Writer (Planned, card only)
+- [ ] Call Analyst (Planned, runnable now: “Analyse this call”)
+- [ ] Proposal Builder (Planned, runnable now: “Build a proposal”)
+- [ ] Trend Spotter (Planned, card only)
+- [ ] Ghostwriter (Planned, runnable now: “Write a post”)
+- [ ] Video Editor (Planned, card only)
+- [ ] Revenue Tracker (Planned, card only)
+- [ ] Support Agent (Planned, card only)
+- [ ] Inbox Manager (Planned, runnable now: “Sort my inbox”)
+- [ ] Bookkeeper (Planned, card only)
+- [ ] Contract Agent (Planned, card only)
+- [ ] Business Brain (Planned, card only)
+- [ ] Chief of Staff (Planned, card only)
+- [ ] Daily Briefer (Planned, card only)
+- [ ] Quality Reviewer (Planned, card only)
