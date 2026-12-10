@@ -91,7 +91,7 @@ Local drafts are the default. Ask for explicit owner approval before reading sen
 
 ## Want it built live?
 
-OsmoSync runs this same agent team inside its own company (124 automations built, 1,042 meetings booked in 12 months) and builds the live version for other companies: connected to your tools, running on your own server with your own keys, with approvals, monitoring and logs. You can book an audit call here: https://cal.osmosync.com/team/audit?utm_source=lead-magnet&utm_medium=skill-file&utm_campaign=company-os-starter&utm_content=readme
+OsmoSync runs agents like these inside its own company (124 automations built, 1,042 meetings booked in 12 months) and builds the live version for other companies: connected to your tools, running on your own server with your own keys, with approvals, monitoring and logs. You can book an audit call here: https://cal.osmosync.com/team/audit?utm_source=lead-magnet&utm_medium=skill-file&utm_campaign=company-os-starter&utm_content=readme
 
 ## Check this clone
 
